@@ -1,5 +1,5 @@
-import AddressSearch from "./address-search";
-import RadarBackground from "./radar-background";
+import AddressSearch from "@/components/home-page/address-search";
+import RadarBackground from "@/components/home-page/radar-background";
 
 export default function Home() {
   return (
