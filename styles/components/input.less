@@ -1,0 +1,36 @@
+.input {
+  .control-transition();
+
+  width: 100%;
+  min-width: 0;
+  min-height: 56px;
+  border: 1px solid @color-border;
+  border-radius: @radius-control;
+  background: @color-surface;
+  color: @color-text;
+  padding: 0 18px;
+  font-family: @font-mono;
+  font-size: 0.9375rem;
+  letter-spacing: -0.02em;
+  outline: none;
+
+  &::placeholder {
+    color: @color-text-muted;
+  }
+
+  &:hover {
+    border-color: @color-border-hover;
+    background: @color-surface-hover;
+  }
+
+  &:focus-visible {
+    .control-focus();
+    border-color: fade(@color-accent, 55%);
+    background: @color-surface-hover;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+}

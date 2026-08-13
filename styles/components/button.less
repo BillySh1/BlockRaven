@@ -1,0 +1,30 @@
+.button {
+  .control-transition();
+
+  min-height: 56px;
+  border: 1px solid transparent;
+  border-radius: @radius-control;
+  background: @color-text;
+  color: @color-background;
+  padding: 0 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover {
+    background: @color-accent-soft;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+
+  &:focus-visible {
+    .control-focus();
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+}

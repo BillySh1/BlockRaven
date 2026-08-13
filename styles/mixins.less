@@ -1,0 +1,12 @@
+.control-focus() {
+  outline: 2px solid fade(@color-accent, 75%);
+  outline-offset: 3px;
+}
+
+.control-transition() {
+  transition:
+    border-color @transition-control,
+    background-color @transition-control,
+    color @transition-control,
+    transform @transition-control;
+}
